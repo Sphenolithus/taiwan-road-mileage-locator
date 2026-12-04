@@ -1,0 +1,76 @@
+{
+  "checkedDate": "2026-12-04",
+  "baselineMetadata": {
+    "sources": [
+      {
+        "authority": "NFB",
+        "updateTime": "2026-06-18T00:08:02+08:00",
+        "sourceUpdateTime": "2026-06-18T00:05:40+08:00",
+        "linkVersion": "25.06.1"
+      },
+      {
+        "authority": "THB",
+        "updateTime": "2026-06-18T03:38:02+08:00",
+        "sourceUpdateTime": "2026-06-18T02:10:17+08:00",
+        "linkVersion": "25.12.1"
+      }
+    ],
+    "count": 4223
+  },
+  "baselineSha256": "a56f42ef35f99d13db6256e4907ccf2464c2575d7b9a8cb5b07c47fc17427da9",
+  "sources": [
+    {
+      "url": "https://tisvcloud.freeway.gov.tw/history/motc20/CCTV.xml",
+      "file": "freeway.xml",
+      "sha256": "7d836b338f256d960ee0675e7ee5f7bd70f12329926f211eda9c6c3b694b0fe2",
+      "updateTime": "2026-12-04T10:05:33+08:00",
+      "authority": "NFB",
+      "rawCount": 1934
+    },
+    {
+      "url": "https://cctv-maintain.thb.gov.tw/opendataCCTVs.xml",
+      "file": "highway.xml",
+      "sha256": "510cb541f09a37bbb28d35fb71d8a8c6d56eed308a1729c1319cf81c1d914441",
+      "updateTime": "2026-12-04T10:10:19+08:00",
+      "authority": "THB",
+      "rawCount": 2358
+    }
+  ],
+  "counts": {
+    "NFB": {
+      "baseline": 1790,
+      "current": 1934,
+      "added": 150,
+      "absent": 6,
+      "changed": 720,
+      "filteredRawRecords": 0
+    },
+    "THB": {
+      "baseline": 2433,
+      "current": 2358,
+      "added": 222,
+      "absent": 297,
+      "changed": 55,
+      "filteredRawRecords": 0
+    }
+  },
+  "changedFieldCounts": {
+    "linkId": 130,
+    "roadId": 40,
+    "route": 157,
+    "direction": 26,
+    "streamUrl": 548,
+    "coordinates": 6,
+    "imageUrl": 44,
+    "mile": 10,
+    "description": 8
+  },
+  "absentIdsWithPossibleRenumbering": 146,
+  "notes": [
+    "Compared by authority and CCTVID, not URL or coordinates.",
+    "Different transport endpoints: baseline TDX JSON; current official agency XML.",
+    "Absent IDs do not prove physical removal; replacement IDs or publication changes are possible.",
+    "Coverage is national freeways and provincial highways, not all municipal or private cameras.",
+    "No image or stream availability check was performed."
+  ]
+}

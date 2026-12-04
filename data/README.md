@@ -8,7 +8,7 @@
 - 交通部高速公路局「國道百公尺里程樁」KML，含 WGS84 坐標，統計至 112 年。
 - 交通部高速公路局「國2甲」CSV。
 - 交通部高速公路局「國4豐潭延伸段_里程樁」CSV。
-- TDX「國道 CCTV」與「省道/快速道路 CCTV」JSON，轉換為 `cctv.geojson.gz.b64`。
+- 高速公路局與公路局公開 CCTV XML，轉換為 `cctv.geojson.gz.b64`。
 
 轉換後範圍：
 
@@ -31,7 +31,10 @@
 
 CCTV 資料：
 
-- 合計：4,223 支
-- 國道來源：TDX `Road/Traffic/CCTV/Freeway`
-- 省道/快速道路來源：TDX `Road/Traffic/CCTV/Highway`
+- 資料日期：2026-12-04。
+- 合計：4,292 支（國道 1,934 支、省道／快速道路 2,358 支）。
+- 國道來源：[高速公路局 CCTV XML](https://tisvcloud.freeway.gov.tw/history/motc20/CCTV.xml)，更新時間 2026-12-04 10:05:33 +08:00。
+- 省道／快速道路來源：[公路局 CCTV XML](https://cctv-maintain.thb.gov.tw/opendataCCTVs.xml)，更新時間 2026-12-04 10:10:19 +08:00。
+- 前版資料為 2026-06-18 的 TDX JSON。本次 TDX 回覆 HTTP 401，改採主管機關公開 XML，沿用原有欄位轉換規則。
+- 異動比對及來源快照見 `../reports/cctv-audit-20261204/`；清單中消失的設備編號不代表實體拆除。
 - 前端會在定位後依座標直線距離列出最近 3 支攝影機，並提供影像連結。
